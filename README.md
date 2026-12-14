@@ -9,7 +9,7 @@ MobileNetV2 görüntü sınıflandırma modelini Python'da **ONNX** formatına d
 
 ## Benchmark Sonuçları (CPU - 4 Thread)
 
-[benchmark.png]
+<img src="benchmark.png" width="750">
 
 | Model | Boyut | Ortalama Süre | FPS | Tahmin |
 | :--- | :--- | :--- | :--- | :--- |
