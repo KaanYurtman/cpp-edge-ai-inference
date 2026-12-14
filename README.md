@@ -8,6 +8,7 @@ MobileNetV2 görüntü sınıflandırma modelini Python'da **ONNX** formatına d
 3. **Inference & Benchmark (C++ / ONNX Runtime):** 3 warmup + 50 tekrar üzerinden `std::chrono` ile ortalama gecikme (ms) ve FPS ölçümü
 
 ## Benchmark Sonuçları (CPU - 4 Thread)
+
 [benchmark.png]
 
 | Model | Boyut | Ortalama Süre | FPS | Tahmin |
@@ -23,7 +24,7 @@ MobileNetV2 görüntü sınıflandırma modelini Python'da **ONNX** formatına d
 ## Derleme ve Çalıştırma
 ```bash
 # 1. ONNX Runtime C++ motorunu indir ve klasöre aç
-wget https://github.com/microsoft/onnxruntime/releases/download/v1.32.0/onnxruntime-linux-x64-1.32.0.tgz
+wget [https://github.com/microsoft/onnxruntime/releases/download/v1.32.0/onnxruntime-linux-x64-1.32.0.tgz](https://github.com/microsoft/onnxruntime/releases/download/v1.32.0/onnxruntime-linux-x64-1.32.0.tgz)
 tar -xzf onnxruntime-linux-x64-1.32.0.tgz
 mv onnxruntime-linux-x64-1.32.0 onnxruntime
 
