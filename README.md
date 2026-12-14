@@ -9,6 +9,7 @@ MobileNetV2 görüntü sınıflandırma modelini Python'da **ONNX** formatına d
 
 ## Benchmark Sonuçları (CPU - 4 Thread)
 [benchmark.png]
+
 | Model | Boyut | Ortalama Süre | FPS | Tahmin |
 | :--- | :--- | :--- | :--- | :--- |
 | MobileNetV2 FP32 | ~14.3 MB | 2.27 ms | 439.6 FPS | golden retriever (207) |
@@ -22,7 +23,7 @@ MobileNetV2 görüntü sınıflandırma modelini Python'da **ONNX** formatına d
 ## Derleme ve Çalıştırma
 ```bash
 # 1. ONNX Runtime C++ motorunu indir ve klasöre aç
-wget https://github.com/microsoft/onnxruntime/releases/download/v1.32.0/onnxruntime-linux-x64-1.32.0.tgz onnxruntime-linux-x64-1.32.0.tgz](https://github.com/microsoft/onnxruntime/releases/download/v1.32.0/onnxruntime-linux-x64-1.32.0.tgz)
+wget https://github.com/microsoft/onnxruntime/releases/download/v1.32.0/onnxruntime-linux-x64-1.32.0.tgz
 tar -xzf onnxruntime-linux-x64-1.32.0.tgz
 mv onnxruntime-linux-x64-1.32.0 onnxruntime
 
